@@ -1,4 +1,8 @@
-## Compiling tree-sitter grammar for old versions of Neovim
+This repo contains tree-sitter grammar + Neovim queries for MetaOCaml. Currently this is implemented as a replacement / superset of the OCaml grammar, it is a soft fork of the upstream OCaml tree-sitter grammar.
+
+---
+
+(TO BE REMOVED) Compiling tree-sitter grammar for old versions of Neovim
 
 Old Neovim uses old tree-sitter ABI versions (e.g. 13 or 14 instead of 15)
 
